@@ -10,15 +10,14 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "com.siadem.patches"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
+        name = "Siadem Patches"
+        description = "My custom Morphe patches"
+        source = "https://github.com/Siadem/morphe-patches"
+        author = "Siadem"
         contact = "na"
         website = "na"
         license = "GPLv3"
