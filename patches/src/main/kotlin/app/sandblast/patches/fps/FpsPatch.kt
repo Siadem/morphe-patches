@@ -1,5 +1,7 @@
 package app.sandblast.patches.fps
 
+import app.morphe.patcher.patch.booleanOption
+import app.morphe.patcher.patch.intOption
 import app.morphe.patcher.patch.rawResourcePatch
 import app.sandblast.patches.shared.AbiSites
 import app.sandblast.patches.shared.NativeSite
@@ -32,7 +34,7 @@ val sandBlastFpsPatch = rawResourcePatch(
     compatibleWith(Constants.COMPATIBILITY_SAND_BLAST)
 
     // ── options ──────────────────────────────────────────────────────────────
-    val fps = this.intOption(
+    val fps = intOption(
         key = "fps",
         default = 60,
         values = mapOf(
@@ -46,7 +48,7 @@ val sandBlastFpsPatch = rawResourcePatch(
         description = "The frame rate the game requests from the Unity engine.",
     )
 
-    val disableVsync = this.booleanOption(
+    val disableVsync = booleanOption(
         key = "disableVsync",
         default = false,
         title = "Disable VSync",
