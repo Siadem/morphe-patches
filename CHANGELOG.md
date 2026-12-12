@@ -1,3 +1,9 @@
+## [1.0.0-dev.2](https://github.com/Siadem/morphe-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-12)
+
+### 🐛 Bug Fixes
+
+* Correct FPS caller 1 verify pattern; limit VSync to field callers ([d0b98a1](https://github.com/Siadem/morphe-patches/commit/d0b98a1775f14c0d2c79cf10bdd6d3d0d3c626f0))
+
 ## 1.0.0-dev.1 (2026-12-12)
 
 ### ✨ New Features
