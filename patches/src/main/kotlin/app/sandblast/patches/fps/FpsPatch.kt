@@ -74,8 +74,8 @@ val sandBlastFpsPatch = rawResourcePatch(
         val sites = listOf(
             NativeSite(
                 label = "caller 0x011175c8 -> set_targetFrameRate (mov w0,#60)",
-                verifyHex = "80078052e1031faaba3d9494a00240f9",
-                replacementHex = movzHex + "e1031faaba3d9494a00240f9",
+                verifyHex = "80078052e1031faabafd3d94a00240f9",
+                replacementHex = movzHex + "e1031faabafd3d94a00240f9",
             ),
             NativeSite(
                 label = "caller 0x01148500 -> set_targetFrameRate (mov w0,#60)",
@@ -107,17 +107,14 @@ val sandBlastFpsPatch = rawResourcePatch(
         // ── optional VSync disable ───────────────────────────────────────────
         if (disableVsync.value == true) {
             // Caller 1 already loads wzr (0) — skip.
-            // Callers 2, 3, 4 load from a field/sp — replace with mov w0, wzr.
+            // Callers 2 and 4 load w0 from a field — replace with mov w0, wzr.
+            // Caller 3 (0x01730a48) is the debug-menu Vsync command loading from
+            // the stack — deliberately left alone, like FPS callers 5 and 6.
             val vsyncSites = listOf(
                 NativeSite(
                     label = "vSync caller 0x016e75f4 — replace ldr w0,[x19,#0x24] with mov w0,wzr",
                     verifyHex = "602640b9e1031faae8ff2694800240f9",
                     replacementHex = "e0031f2ae1031faae8ff2694800240f9",
-                ),
-                NativeSite(
-                    label = "vSync caller 0x01730a48 — replace ldr w0,[sp,#0xc] with mov w0,wzr",
-                    verifyHex = "e00f40b9e1031faad3da2594e0330091",
-                    replacementHex = "e0031f2ae1031faad3da2594e0330091",
                 ),
                 NativeSite(
                     label = "vSync caller 0x017482bc — replace ldr w0,[x19,#0x28] with mov w0,wzr",
