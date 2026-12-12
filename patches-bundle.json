@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-12T19:27:06",
-  "description": "## 1.0.0-dev.1 (2026-12-12)\n\n### ✨ New Features\n\n* Add Sand Blast FPS unlock patch ([462ac2d](https://github.com/Siadem/morphe-patches/commit/462ac2d950457d7f01a307a26eeb8911b77fd913))\n\n### 🐛 Bug Fixes\n\n* Re-add intOption and booleanOption imports ([e42f2ef](https://github.com/Siadem/morphe-patches/commit/e42f2ef4981084d6a40373856048d67dd27bf73e))\n* Use this.intOption and this.booleanOption ([6a63582](https://github.com/Siadem/morphe-patches/commit/6a635829ea05d6e85b675a6d1ea82bec02b2e266))",
-  "download_url": "https://github.com/Siadem/morphe-patches/releases/download/v1.0.0-dev.1/patches-1.0.0-dev.1.mpp",
+  "created_at": "2026-12-12T20:34:35",
+  "description": "## [1.0.0-dev.2](https://github.com/Siadem/morphe-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-12)\n\n### 🐛 Bug Fixes\n\n* Correct FPS caller 1 verify pattern; limit VSync to field callers ([d0b98a1](https://github.com/Siadem/morphe-patches/commit/d0b98a1775f14c0d2c79cf10bdd6d3d0d3c626f0))",
+  "download_url": "https://github.com/Siadem/morphe-patches/releases/download/v1.0.0-dev.2/patches-1.0.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.1"
+  "version": "1.0.0-dev.2"
 }
