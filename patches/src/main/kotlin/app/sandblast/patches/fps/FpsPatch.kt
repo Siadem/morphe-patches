@@ -32,7 +32,7 @@ val sandBlastFpsPatch = rawResourcePatch(
     compatibleWith(Constants.COMPATIBILITY_SAND_BLAST)
 
     // ── options ──────────────────────────────────────────────────────────────
-    val fps = intOption(
+    val fps = this.intOption(
         key = "fps",
         default = 60,
         values = mapOf(
@@ -46,7 +46,7 @@ val sandBlastFpsPatch = rawResourcePatch(
         description = "The frame rate the game requests from the Unity engine.",
     )
 
-    val disableVsync = booleanOption(
+    val disableVsync = this.booleanOption(
         key = "disableVsync",
         default = false,
         title = "Disable VSync",
