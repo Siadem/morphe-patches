@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.0.0-dev.2",
+  "version": "1.0.0-dev.3",
   "patches": [
     {
       "name": "Example Patch",
@@ -85,6 +85,60 @@
           "type": "kotlin.Boolean",
           "default": false,
           "values": null
+        }
+      ]
+    },
+    {
+      "name": "Unlimited money",
+      "description": "Sand Blast currency: spends always succeed and the displayed balance can be raised. Spend mode 'free' deducts nothing and plays no sound; 'keepSound' still plays the spend sound.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.inspiredsquare.sand.blast",
+          "name": "Sand Blast",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF9800",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "190",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "spendMode",
+          "title": "Spend mode",
+          "description": "free: every spend succeeds, nothing is deducted, no spend sound. keepSound: every spend succeeds, nothing is deducted, spend sound still plays. off: spends behave normally.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": "free",
+          "values": {
+            "free": "free",
+            "keepSound": "keepSound",
+            "off": "off"
+          }
+        },
+        {
+          "key": "balance",
+          "title": "Displayed balance",
+          "description": "Constant returned by the currency getter. Values are multiples of 65536 (single-instruction encoding) far below INT_MAX so reward additions cannot overflow.",
+          "required": false,
+          "type": "kotlin.Int",
+          "default": 99942400,
+          "values": {
+            "off (real balance)": 0,
+            "99,942,400 (approx. 100M)": 99942400,
+            "499,974,144 (approx. 500M)": 499974144
+          }
         }
       ]
     }

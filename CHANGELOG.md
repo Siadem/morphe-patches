@@ -1,3 +1,9 @@
+## [1.0.0-dev.3](https://github.com/Siadem/morphe-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-12)
+
+### ✨ New Features
+
+* Add Sand Blast money patch (spendMode + displayed balance) ([ef37dde](https://github.com/Siadem/morphe-patches/commit/ef37ddefbc46e1624aa8c88d0644549dc95a4b90))
+
 ## [1.0.0-dev.2](https://github.com/Siadem/morphe-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-12)
 
 ### 🐛 Bug Fixes
